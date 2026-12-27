@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>沐泥研究所</title>
+<meta name="claude:search" content="沐泥研究所的品牌網站，介紹手作黏土盆栽作品、老師與課程，並可預約做黏土。訪客能轉動作品環、翻開作品卡、自己搭配一盆黏土盆栽，再填寫預約單。畫面使用橄欖、磚紅、焦糖與深咖啡色的立體黏土動畫。">
+<meta name="description" content="沐泥研究所｜黏土盆栽手作，大人小孩都可以做。看作品、捏一盆，再預約做黏土。">
+<link rel="icon" href="assets/clay/deco2.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chiron+GoRound+TC:wght@400;500;700;900&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#works">跳到作品</a>
+<header class="nav">
+  <a href="#top" aria-label="沐泥研究所，回到最上面"><img src="assets/wordmark.png" alt="" width="2622" height="970"></a>
+  <nav aria-label="主選單"><a href="#works">作品</a><a href="#make">捏一盆</a><a href="#about">關於我</a><a href="#book">預約</a></nav>
+</header>
+
+<main id="top">
+<section class="hero">
+  <h1 class="word" id="word" aria-label="沐泥研究所"><img class="flat" src="assets/wordmark.png" alt=""></h1>
+  <div class="lead">
+    <p class="big">沒有天賦也沒關係，我們慢慢捏。</p>
+    <p>黏土盆栽手作，大人小孩都可以做。</p>
+    <p class="cta"><a class="btn brick" href="#book">預約做黏土</a><a class="btn olive" href="#works">看看作品</a></p>
+  </div>
+  <div class="shelf" id="shelf" aria-hidden="true"></div>
+</section>
+
+<section class="works" id="works">
+  <img class="coil" src="assets/clay/coil.webp" alt="">
+  <div class="wrap head"><h2>不用澆水的盆栽</h2><p>左右滑動轉一轉，點正面的作品就能翻開。</p></div>
+  <div class="scene" id="scene" role="group" aria-label="作品轉盤，可用左右方向鍵轉動"><div class="ring" id="ring"></div></div>
+  <div class="ringbar"><button class="round" id="prev" aria-label="上一件作品">‹</button><p id="cap" aria-live="polite"></p><button class="round" id="next" aria-label="下一件作品">›</button></div>
+</section>
+
+<section class="make" id="make">
+  <img class="deco spin" data-spin=".12" style="right:3%;top:8%;width:clamp(56px,8vw,110px)" src="assets/clay/ball-brick.webp" alt="">
+  <div class="wrap two">
+    <div class="turn"><div class="stage" id="stage" role="img"></div><div class="plate"></div></div>
+    <div class="pick">
+      <h2>先捏一盆看看</h2>
+      <p>選盆器、植物和小裝飾，喜歡的組合可以直接帶去預約。</p>
+      <div id="opts"></div>
+      <p class="cta"><a class="btn dark" id="take" href="#book">帶這盆去預約</a><button class="text" id="rand" type="button">隨便捏一盆</button><button class="text" id="spin" type="button">轉一圈</button></p>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <img class="deco spin" data-spin="-.1" style="left:2%;bottom:6%;width:clamp(60px,9vw,130px)" src="assets/clay/ball-olive.webp" alt="">
+  <div class="wrap">
+    <h2>翻開我的黏土筆記</h2>
+    <div class="pad" id="pad">
+      <img class="bind" src="assets/clay/coil.webp" alt="">
+      <div class="leaves" id="leaves"></div>
+    </div>
+    <div class="padbar"><button class="round" id="pprev" aria-label="上一頁">‹</button><p id="pcap" aria-live="polite"></p><button class="round" id="pnext" aria-label="下一頁">›</button></div>
+  </div>
+</section>
+
+<section class="does" id="class">
+  <div class="wrap">
+    <h2>可以一起做這些</h2>
+    <ul class="list">
+      <li><img src="assets/clay/plant2.webp" alt="" loading="lazy"><div><h3>黏土盆栽教學</h3><p>從一片葉子開始，捏出多肉、仙人掌和自己的小花園。</p></div></li>
+      <li><img src="assets/clay/deco0.webp" alt="" loading="lazy"><div><h3>異素材創作</h3><p>把黏土和樹皮、石頭、陶盆等不同素材放在一起玩。</p></div></li>
+      <li><img src="assets/clay/deco2.webp" alt="" loading="lazy"><div><h3>客製黏土模型</h3><p>說說你想要的樣子，依需求製作專屬的黏土作品。</p></div></li>
+    </ul>
+    <h3 class="sub">做一盆的過程</h3>
+    <div class="steps" id="steps" tabindex="0" role="group" aria-label="製作過程，可左右滑動"></div>
+    <p class="fine">過程會依作品和學員調整，第一次碰黏土也可以。</p>
+  </div>
+</section>
+
+<section class="book" id="book">
+  <img class="deco spin" data-spin=".06" style="right:-2%;top:6%;width:clamp(120px,20vw,300px)" src="assets/clay/pin.webp" alt="">
+  <div class="wrap">
+    <h2>預約做黏土</h2>
+    <p class="intro">填好想做的東西和方便的時間。確切時間、地點與費用，由老師回覆後確認。</p>
+    <div class="flip" id="flip">
+      <form class="card front" id="form" novalidate>
+        <fieldset><legend>誰要來做？</legend><div class="chips" id="who"></div></fieldset>
+        <fieldset><legend>想做什麼？</legend><div class="chips" id="what"></div></fieldset>
+        <div class="mine" id="mine" hidden><div class="stage" id="ministage"></div><p><b>你捏的這一盆</b><span id="minetxt"></span></p><button type="button" class="text" id="drop">不要帶</button></div>
+        <div class="grid">
+          <div><label for="n">人數</label><div class="count"><button type="button" class="round" id="less" aria-label="減少一人">−</button><input id="n" inputmode="numeric" value="2" aria-describedby="e-n"><button type="button" class="round" id="more" aria-label="增加一人">＋</button></div><p class="err" id="e-n"></p></div>
+          <div><label for="date">希望日期</label><input type="date" id="date" aria-describedby="e-date"><p class="err" id="e-date"></p></div>
+          <div><label for="slot">方便時段</label><select id="slot"><option>上午</option><option selected>下午</option><option>晚上</option><option>都可以</option></select></div>
+          <div><label for="name">怎麼稱呼你</label><input id="name" autocomplete="name" aria-describedby="e-name"><p class="err" id="e-name"></p></div>
+          <div class="wide"><label for="contact">聯絡方式（電話、LINE 或 Email）</label><input id="contact" aria-describedby="e-contact"><p class="err" id="e-contact"></p></div>
+          <div class="wide"><label for="note">想先告訴老師的事（選填）</label><textarea id="note" rows="3" placeholder="例如：小朋友 6 歲，第一次玩黏土"></textarea></div>
+        </div>
+        <input id="hp" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" hidden>
+        <button class="btn brick" id="send">做好預約單</button>
+        <p class="fine" id="privacy">資料只用來聯絡預約。</p>
+      </form>
+      <div class="card back" id="ticket" inert>
+        <img src="assets/clay/heart.webp" alt="" width="243" height="236">
+        <h3 id="tt" tabindex="-1"></h3><p id="tmsg"></p><pre id="sum"></pre>
+        <p class="cta" id="tacts"></p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap"><img src="assets/clay/pot1.webp" alt="" loading="lazy"><p class="big">如果你能喜歡我的作品，<br>就是給我最大的鼓勵。</p><p id="links"></p><p class="fine">沐泥研究所｜手作黏土</p></div>
+</footer>
+<button class="bun" id="bun" type="button" aria-label="跟兔子玩"><span id="say" role="status"></span><i id="bunimg"></i></button>
+<script src="config.js"></script>
+<script>
+const LAY=Object.assign({},{"w0":[2.746,21.856,10.259,20.619,194,144],"w1":[2.86,36.495,10.145,21.443,192,150],"w2":[3.509,52.062,10.717,27.526,202,192],"w3":[10.374,12.887,21.892,72.577,413,507],"w4":[23.951,46.598,8.924,22.887,168,160],"w5":[29.519,21.856,10.259,20.619,194,144],"w6":[29.634,36.495,10.145,21.443,192,150],"w7":[30.282,52.062,10.717,27.526,202,192],"w8":[38.253,13.918,21.053,73.196,397,511],"w9":[44.203,48.969,15.256,35.876,288,251],"w10":[49.199,45.67,8.963,22.784,169,159],"w11":[61.67,42.99,14.111,36.186,266,253],"w12":[73.188,42.165,13.959,37.423,264,261],"w13":[84.325,42.371,8.734,37.216,165,260],"w14":[88.635,42.577,9.764,37.01,184,258],"word":[2622,970,15]},{"soil":[18.25,57.333,63.75,18.8,459,169],"pot1":[12.833,41,74.25,59,535,531],"plant0":[22.417,24.467,55.083,47.067,397,424],"plant2":[25.917,13.067,54.75,59.467,394,535],"deco0":[54,45.533,33.917,27,244,243],"deco2":[55.75,41.267,30.417,32.333,219,291]},{"pot0":[15,59.4,69.917,40.6,503,365],"pot2":[16.75,59.4,66.417,40.6,478,365],"plant1":[16.917,24.4,65.833,47.133,474,424],"plant3":[11.583,14.333,78.5,60,565,540],"deco1":[51.5,36.2,40.75,36.867,293,332]});
+{
+const $ = id => document.getElementById(id), calm = matchMedia('(prefers-reduced-motion:reduce)').matches;
+// 圖片路徑以頁面上已載入的圖為準，各種預覽環境都找得到
+const ROOT = document.querySelector(".nav img").src.replace(/assets\/wordmark.*$/, "");
+const SET = typeof CONFIG === "undefined" ? {} : CONFIG;
+const clay = n => `${ROOT}assets/clay/${n}.webp`;
+const at = n => { const l = LAY[n]; return `left:${l[0]}%;top:${l[1]}%;width:${l[2]}%`; };
+const replay = (el, c) => { el.classList.remove(c); void el.offsetWidth; el.classList.add(c); };
+
+/* ---------- 標準字：每一筆都是獨立的黏土 ---------- */
+const word = $('word'), H = LAY.word[1], crop = 780, off = 130;
+word.innerHTML = [...Array(LAY.word[2]).keys()].map(i => {
+  const l = LAY['w' + i];
+  return `<img src="${clay('w' + i)}" alt="" draggable="false" style="--i:${i};left:${l[0]}%;top:${(l[1] / 100 * H - off) / crop * 100}%;width:${l[2]}%">`;
+}).join('');
+Promise.all([...word.children].map(m => m.decode().catch(() => {}))).then(() => word.classList.add('go'));
+for (const m of word.children) for (const e of ['pointerenter', 'pointerdown']) m.addEventListener(e, () => word.classList.contains('set') && replay(m, 'poke'));
+setTimeout(() => word.classList.add('set'), 2600);
+
+/* ---------- 盆栽組合 ---------- */
+const PARTS = {
+  pot: { name: '盆器', list: ['愛心圓盆', '兔子盆', '波浪陶盆'], pic: 'pot' },
+  plant: { name: '植物', list: ['開花仙人球', '石蓮', '兔耳仙人掌', '虹之玉'], pic: 'plant' },
+  deco: { name: '小裝飾', list: ['蘑菇', '愛心路牌', '小兔子'], pic: 'deco' }
+};
+const layers = (s, drop) => ['soil', 'plant' + s.plant, 'deco' + s.deco, 'pot' + s.pot].map(n => {
+  const k = n.replace(/\d/, ''), shift = k === 'deco' && s.pot === 1 ? ';margin-left:-9%' : '';
+  return `<img class="p ${k === 'plant' ? 'pl' : ''} ${drop === k ? 'in' : ''}" src="${clay(n)}" alt="" style="${at(n)}${shift}">`;
+}).join('');
+const label = s => `${PARTS.pot.list[s.pot]}、${PARTS.plant.list[s.plant]}、${PARTS.deco.list[s.deco]}`;
+$('shelf').innerHTML = [
+  [{ pot: 0, plant: 1, deco: 0 }, 'left:3%', ''], [{ pot: 2, plant: 0, deco: 1 }, 'left:26%', 'mid'], [{ pot: 1, plant: 2, deco: 2 }, 'right:4%', '']
+].map(([s, p, c]) => `<div class="stage ${c}" style="${p}">${layers(s)}</div>`).join('') + '<i class="sprite" id="hop" style="right:27%;width:clamp(120px,19vw,235px)"></i>';
+
+let my = { pot: 1, plant: 1, deco: 0 }, carry = false;
+const stage = $('stage');
+const draw = drop => { stage.innerHTML = layers(my, drop); stage.setAttribute('aria-label', '你的盆栽：' + label(my)); if (carry) mine(); };
+$('opts').innerHTML = Object.entries(PARTS).map(([k, g]) => `<fieldset><legend>${g.name}</legend><div class="sw">${g.list.map((n, i) =>
+  `<label><input type="radio" name="${k}" id="${k}-${i}" value="${i}" ${my[k] === i ? 'checked' : ''}><span><img src="${clay(g.pic + i)}" alt=""></span><small>${n}</small></label>`).join('')}</div></fieldset>`).join('');
+$('opts').addEventListener('change', e => { my[e.target.name] = +e.target.value; draw(e.target.name); });
+$('rand').onclick = () => { const old = label(my); do for (const k in PARTS) my[k] = Math.random() * PARTS[k].list.length | 0; while (label(my) === old); for (const k in my) $(`${k}-${my[k]}`).checked = true; draw('plant'); };
+$('spin').onclick = () => replay(stage, 'rot');
+function mine() { $('mine').hidden = !carry; $('ministage').innerHTML = layers(my); $('minetxt').textContent = label(my); }
+$('take').onclick = () => { carry = true; mine(); $('what-0').checked = true; reopen(); };
+$('drop').onclick = () => { carry = false; mine(); };
+draw();
+
+/* ---------- 作品轉盤：滑動、旋轉、翻開 ---------- */
+const WORKS = [
+  ['紫色石蓮', '厚厚的葉片一層一層展開，旁邊藏著一道小柵欄。'], ['紅色虹之玉', '圓滾滾的果凍葉，一高一低住在兩個盆裡。'],
+  ['條紋十二卷', '尖尖的葉子上，有一點一點的白色紋路。'], ['斑點伽藍菜', '三株高高低低，葉面帶著深色斑點。'],
+  ['深綠疊葉', '葉片沿著莖往上疊，腳邊有石頭和青苔。'], ['筒葉花月', '像小喇叭一樣的葉子，從彎彎的枝幹長出來。'],
+  ['貓咪盆仙人球', '仙人球和青苔，一起坐在貓咪的背上。'], ['信箱小花園', '白柵欄、小信箱、仙人掌，還有一朵紅蘑菇。'],
+  ['腳踏車盆栽', '掛著歡迎牌的小盆，裡面有兔耳仙人掌。'], ['上板鹿角蕨', '長在樹皮和木片上的鹿角蕨，可以排成一整面。']
+], TINT = ['#e2b795', '#c6b684', '#dfa593'];
+const ring = $('ring'), scene = $('scene'), N = WORKS.length, STEP = 360 / N;
+ring.innerHTML = WORKS.map(([t, d], i) => `<div class="item"><button type="button" aria-label="${t}，翻開看說明" aria-pressed="false"><span class="face"><img src="${ROOT}assets/works/${i + 1}.jpg" alt="黏土盆栽作品：${t}" draggable="false"></span><span class="face b" style="--c:${TINT[i % 3]}"><b>${t}</b>${d}</span></button></div>`).join('');
+const items = [...ring.children];
+let ang = 0, goal = 0, cur = -1, seen = false, touched = false, last = 0;
+const mod = (a, n) => ((a % n) + n) % n;
+let rad = 0;
+const size = () => { rad = ring.offsetWidth / 2 / Math.tan(Math.PI / N) * 1.13; items.forEach((e, i) => e.style.transform = `rotateY(${i * STEP}deg) translateZ(${rad}px)`); paint(); };
+function paint() {
+  ring.style.transform = `translateZ(${-rad}px) rotateY(${ang}deg)`;
+  const f = mod(Math.round(-ang / STEP), N);
+  items.forEach((e, i) => { const a = Math.abs(mod(i * STEP + ang + 180, 360) - 180); e.style.opacity = a > 100 ? .22 : a > 60 ? .7 : 1; e.style.pointerEvents = a > 80 ? 'none' : ''; });
+  if (f !== cur) { cur = f; items.forEach((e, i) => { const b = e.firstChild; b.tabIndex = i === f ? 0 : -1; if (i !== f) { b.classList.remove('open'); b.setAttribute('aria-pressed', false); } }); $('cap').textContent = `${WORKS[f][0]}（${f + 1} / ${N}）`; }
+}
+function turn(k) { touched = true; goal = (Math.round(goal / STEP) - k) * STEP; }
+$('prev').onclick = () => turn(-1); $('next').onclick = () => turn(1);
+scene.addEventListener('keydown', e => { if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') { e.preventDefault(); turn(e.key === 'ArrowLeft' ? -1 : 1); setTimeout(() => items[cur].firstChild.focus({ preventScroll: true }), 420); } });
+let down = null, moved = 0;
+scene.addEventListener('pointerdown', e => { down = { x: e.clientX, g: goal }; moved = 0; });
+addEventListener('pointermove', e => { if (!down) return; const dx = e.clientX - down.x; moved = Math.max(moved, Math.abs(dx)); if (moved > 6) { touched = true; scene.classList.add('drag'); goal = down.g + dx * .22; } });
+for (const n of ['pointerup', 'pointercancel']) addEventListener(n, () => { if (!down) return; down = null; scene.classList.remove('drag'); if (moved > 6) goal = Math.round(goal / STEP) * STEP; });
+items.forEach((e, i) => e.firstChild.addEventListener('click', ev => {
+  if (moved > 6 && ev.detail) return; touched = true;
+  if (i !== cur) { let d = mod(i - cur, N); if (d > N / 2) d -= N; return turn(d); }
+  goal = Math.round(goal / STEP) * STEP; const o = ev.currentTarget.classList.toggle('open'); ev.currentTarget.setAttribute('aria-pressed', o);
+}));
+function spin(t) { if (!seen) return; const dt = Math.min(50, t - last); last = t; if (!touched && !calm) goal -= dt * .007; const n = calm ? goal : ang + (goal - ang) * (1 - Math.exp(-dt / 130)); if (Math.abs(n - ang) > .002) { ang = n; paint(); } requestAnimationFrame(spin); }
+const io = new IntersectionObserver(([e]) => { const was = seen; seen = e.isIntersecting; if (seen && !was) { last = performance.now(); requestAnimationFrame(spin); } });
+io.observe(scene); const ro = new ResizeObserver(size); ro.observe(ring); size();
+
+/* ---------- 黏土筆記：往上翻頁 ---------- */
+const PAGES = [
+  ['我是賴宇軒', '<p>我一直都是普通班，美術是自學的。</p><p>剛認識時有點內向，熟了之後話很多。</p>', '<i class="sprite" id="noteBun"></i>', '#f3dccb', '#3b2120'],
+  ['沒有天賦，那就努力', '<p>這是我的人生態度。特殊選材面試時，我發現自己其實也沒那麼差。</p><p>如果你對手作有興趣，卻怕自己沒天賦，這裡很適合你。</p>', '<img src="' + clay("sprout") + '" alt="">', '#968048', '#241110'],
+  ['我想成為的老師', '<p>我的黏土老師什麼都會：仿真植物、仿真甜品、模型。</p><p>我也想當有創意、有耐心，能配合每位學員調整教法的講師。</p>', '<img src="' + clay("trowel") + '" alt="">', '#c88b62', '#2b1615'],
+  ['講師證與證書', '<ul><li>麵包花多肉藝術小品講師證</li><li>創意甜品藝術講師證</li><li>黏土捏塑設計五級合格證書</li></ul>', '<img src="' + clay("plant1") + '" alt="">', '#f3dccb', '#3b2120'],
+  ['也一直在畫畫', '<ul><li>全國學生美展水墨第三名</li><li>全國學生美展水墨多次佳作</li><li>西畫全國佳作</li></ul>', '<img src="' + clay("plant3") + '" alt="">', '#583634', '#fff']
+];
+$('leaves').innerHTML = PAGES.map(([h, b, p, c, t], i) => `<article class="leaf" style="--c:${c};--t:${t};z-index:${PAGES.length - i}"><div class="pic">${p}</div><div><h3>${h}</h3>${b}</div></article>`).join('');
+const leaves = [...$('leaves').children]; let page = 0, hideT;
+function flip(k) {
+  const to = mod(page + k, PAGES.length); leaves.forEach(l => l.classList.remove('rest')); page = to;
+  leaves.forEach((l, i) => { l.classList.toggle('up', i < page); l.inert = i !== page; });
+  clearTimeout(hideT); hideT = setTimeout(() => leaves.forEach((l, i) => l.classList.toggle('rest', i > page)), 950);
+  $('pcap').textContent = `第 ${page + 1} 頁，共 ${PAGES.length} 頁`;
+}
+$('pnext').onclick = () => flip(1); $('pprev').onclick = () => flip(-1); flip(0);
+let px = null; $('pad').addEventListener('pointerdown', e => px = [e.clientX, e.clientY]);
+$('pad').addEventListener('pointerup', e => { if (px && Math.abs(e.clientX - px[0]) > 45 && Math.abs(e.clientX - px[0]) > Math.abs(e.clientY - px[1])) flip(e.clientX < px[0] ? 1 : -1); px = null; });
+$('pad').style.touchAction = 'pan-y';
+
+/* ---------- 製作過程 ---------- */
+$('steps').innerHTML = [['pot0', '選一個盆', '先決定這盆植物要住在哪裡。'], ['ball-olive', '揉土調色', '把黏土揉軟，調出喜歡的顏色。'], ['sprout', '捏葉片', '一片一片來，大小不一樣才自然。'], ['plant1', '組合起來', '從中心往外，慢慢疊成一株。'], ['deco0', '布置小景', '加上青苔、石頭或小蘑菇。']]
+  .map(([i, t, d]) => `<div class="step"><div><img src="${clay(i)}" alt="" loading="lazy"></div><b>${t}</b><p>${d}</p></div>`).join('');
+
+/* ---------- 兔子動作圖集 ---------- */
+function play(el, a, b, fps = 30, end) { if (!el) return; clearInterval(el._t); let f = calm ? b : a; const show = () => { el.style.backgroundPosition = `${f % 10 / 9 * 100}% ${(f / 10 | 0) / 7 * 100}%`; if (f >= b) { clearInterval(el._t); end && end(); } f++; }; show(); if (!calm && a < b) el._t = setInterval(show, 1000 / fps); }
+const hop = $('hop'), bun = $('bunimg'), sheet = new Image; sheet.src = clay('rabbit-sheet');
+play(bun, 73, 73); play($('noteBun'), 73, 73);
+sheet.decode().catch(() => {}).then(() => setTimeout(() => play(hop, 0, 73), calm ? 0 : 1300));
+const flick = el => play(el, 64, 73, 20);
+if (!calm) setInterval(() => { if (!document.hidden) { flick(bun); setTimeout(() => flick($('noteBun')), 900); } }, 5200);
+const SAY = { top: '戳戳看上面的字，它們是軟的。', works: '點一下作品，可以翻開。', make: '你想要哪一種盆？', about: '往下一頁翻翻看。', class: '小朋友也可以一起來。' };
+let where = 'top', sayT; const talk = s => { $('say').textContent = s; $('say').classList.add('on'); clearTimeout(sayT); sayT = setTimeout(() => $('say').classList.remove('on'), 3200); };
+$('bun').onclick = () => { play(bun, 0, 73, 40); talk(SAY[where] || SAY.top); };
+const so = new IntersectionObserver(es => { for (const e of es) if (e.isIntersecting) { where = e.target.id || 'top'; $('bun').classList.toggle('hide', where === 'book' || where === 'top'); $('bun').classList.toggle('tuck', where === 'works' || where === 'about'); } }, { rootMargin: '-45% 0px -50% 0px' });
+document.querySelectorAll('main>section').forEach(s => so.observe(s));
+
+/* ---------- 捲動時滾動的黏土 ---------- */
+const spins = [...document.querySelectorAll('.spin')]; let tick = false;
+if (!calm) addEventListener('scroll', () => { if (tick) return; tick = true; requestAnimationFrame(() => { tick = false; const y = scrollY; for (const s of spins) s.style.transform = `translateY(${Math.sin(y / 260) * 14}px) rotate(${Math.sin(y * s.dataset.spin / 26) * 16}deg)`; }); }, { passive: true });
+
+/* ---------- 預約 ---------- */
+const chips = (id, a, on) => $(id).innerHTML = a.map((t, i) => `<label><input type="radio" name="${id}" id="${id}-${i}" value="${t}" ${i === on ? 'checked' : ''}><span>${t}</span></label>`).join('');
+chips('who', ['大人', '小孩', '親子一起', '一群朋友'], 2); chips('what', ['黏土盆栽', '異素材創作', '客製黏土模型', '還沒想好'], 0);
+const day = (d => { d.setDate(d.getDate() + 1); return [d.getFullYear(), d.getMonth() + 1, d.getDate()].map(v => String(v).padStart(2, '0')).join('-'); })(new Date);
+$('date').min = day;
+const sendText = SET.formEndpoint ? '送出預約' : '做好預約單'; $('send').textContent = sendText;
+if (SET.formEndpoint) $('privacy').textContent = '資料只用來聯絡預約，會透過 Formspree 寄送。';
+const step = k => { $('n').value = Math.max(1, Math.min(30, (parseInt($('n').value) || 0) + k)); };
+$('less').onclick = () => step(-1); $('more').onclick = () => step(1);
+const val = id => $(id).value.trim(), pick = n => document.querySelector(`[name=${n}]:checked`).value;
+const RULE = { n: v => /^\d+$/.test(v) && +v > 0 && +v <= 30 ? '' : '請填 1 到 30 人。', date: v => !v ? '請選一個日期。' : v < day ? '請選明天以後的日期。' : '', name: v => v ? '' : '請告訴我怎麼稱呼你。', contact: v => v.length > 3 ? '' : '請留下能聯絡到你的方式。' };
+const check = id => { const m = RULE[id](val(id)); $('e-' + id).textContent = m; $(id).setAttribute('aria-invalid', !!m); return !m; };
+for (const id in RULE) $(id).addEventListener('input', () => $('e-' + id).textContent && check(id));
+const button = (t, fn, c = 'text') => { const b = document.createElement('button'); b.type = 'button'; b.className = c; b.textContent = t; b.onclick = fn; return b; };
+const link = (t, h, c = 'btn olive') => { const a = document.createElement('a'); a.className = c; a.href = h; a.textContent = t; return a; };
+function reopen() { $('flip').classList.remove('done'); $('ticket').inert = true; $('form').inert = false; }
+$('form').addEventListener('submit', async e => {
+  e.preventDefault();
+  const bad = Object.keys(RULE).filter(id => !check(id)); if (bad.length) return $(bad[0]).focus();
+  const [y, m, d] = val('date').split('-').map(Number), w = '日一二三四五六'[new Date(y, m - 1, d).getDay()];
+  const text = [`稱呼：${val('name')}`, `聯絡：${val('contact')}`, `對象：${pick('who')}，${+val('n')} 人`, `想做：${pick('what')}`, carry && `搭配：${label(my)}`, `希望時間：${y}/${m}/${d}（${w}）${val('slot')}`, val('note') && `備註：${val('note')}`].filter(Boolean).join('\n');
+  const mail = val('contact').match(/[^\s@]+@[^\s@]+\.[^\s@]+/);
+  const data = { _subject: `預約做黏土：${val('name')}，${m}/${d} ${val('slot')}`, 預約內容: text, ...(mail && { email: mail[0] }), _gotcha: $('hp').value };
+  let sent = false, fail = false;
+  if (SET.formEndpoint) { $('send').disabled = true; $('send').textContent = '送出中'; try { const r = await fetch(SET.formEndpoint, { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify(data) }); sent = r.ok; fail = !r.ok; } catch { fail = true; } $('send').disabled = false; $('send').textContent = sendText; }
+  $('tt').textContent = sent ? '預約單送出了' : '預約單做好了';
+  $('tmsg').textContent = sent ? '老師會再跟你確認時間、地點與費用。' : fail ? '剛剛沒有送出成功，請複製下面的內容直接傳給老師。' : SET.email || SET.line ? '還差一步，把這張單子傳給老師。' : '還沒有送出。請複製下面的內容，傳給老師。';
+  $('sum').textContent = text;
+  const acts = $('tacts'); acts.replaceChildren();
+  if (!sent) {
+    if (SET.email) acts.append(link('用 Email 寄出', `mailto:${SET.email}?subject=${encodeURIComponent('預約做黏土')}&body=${encodeURIComponent(text)}`));
+    if (SET.line) acts.append(link('打開 LINE', SET.line));
+    acts.append(button('複製預約單', async ev => { const b = ev.currentTarget; try { await navigator.clipboard.writeText(text); b.textContent = '複製好了'; } catch { getSelection().selectAllChildren($('sum')); b.textContent = '已選取，請按複製'; } }, 'btn brick'));
+  }
+  acts.append(button('回去修改', reopen));
+  $('flip').classList.add('done'); $('form').inert = true; $('ticket').inert = false; $('tt').focus({ preventScroll: true }); $('flip').scrollIntoView({ block: 'start' });
+});
+$('links').append(...[['Email', SET.email && 'mailto:' + SET.email], ['LINE', SET.line], ['Instagram', SET.instagram]].filter(x => x[1]).map(([t, h]) => link(t, h, '')));
+}
+</script>
+</body>
+</html>
